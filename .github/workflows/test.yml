@@ -9,8 +9,8 @@ jobs:
     name: Basic lint
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: ./
+      - uses: actions/checkout@v7.0.1
+      - uses: $/
         with:
           files: test/valid.conf
 
@@ -18,8 +18,8 @@ jobs:
     name: Partial config with context
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: ./
+      - uses: actions/checkout@v7.0.1
+      - uses: $/
         continue-on-error: true
         with:
           files: test/server-block.conf
@@ -29,8 +29,8 @@ jobs:
     name: JSON output format
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: ./
+      - uses: actions/checkout@v7.0.1
+      - uses: $/
         with:
           files: test/valid.conf
           format: json
@@ -39,8 +39,8 @@ jobs:
     name: Multiple files
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: ./
+      - uses: actions/checkout@v7.0.1
+      - uses: $/
         continue-on-error: true
         with:
           files: test/valid.conf test/server-block.conf
@@ -49,8 +49,8 @@ jobs:
     name: Cache disabled
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: ./
+      - uses: actions/checkout@v7.0.1
+      - uses: $/
         with:
           files: test/valid.conf
           cache: false
@@ -59,8 +59,8 @@ jobs:
     name: test-plugins
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: ./
+      - uses: actions/checkout@v7.0.1
+      - uses: $/
         with:
           command: test-plugins
           plugins: test/plugins
@@ -84,8 +84,8 @@ jobs:
     name: test-plugins without plugins input fails
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: ./
+      - uses: actions/checkout@v7.0.1
+      - uses: $/
         id: run
         continue-on-error: true
         with:
@@ -100,8 +100,8 @@ jobs:
     name: Lint with a WASM plugin
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: ./
+      - uses: actions/checkout@v7.0.1
+      - uses: $/
         with:
           files: test/valid.conf
           plugins: test/plugins
