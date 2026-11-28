@@ -55,7 +55,7 @@ Lint a partial config file (e.g., a server block snippet):
 - uses: walf443/nginx-lint-action@v1
   with:
     files: nginx.conf
-    version: "0.3.0"
+    version: "0.25.0"
 ```
 
 ### With WASM plugins
@@ -177,7 +177,7 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: walf443/nginx-lint-action@v1
         with:
           files: nginx.conf
@@ -202,7 +202,7 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 

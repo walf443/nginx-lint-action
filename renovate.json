@@ -4,10 +4,29 @@
   "customManagers": [
     {
       "customType": "regex",
-      "fileMatch": ["^action\\.yml$"],
+      "managerFilePatterns": ["/^action\\.yml$/"],
       "matchStrings": [
         "default:\\s*\"(?<currentValue>[\\d.]+)@(?<currentDigest>sha256:[a-f0-9]+)\"\\s*#\\s*renovate:\\s*datasource=(?<datasource>[^\\s]+)\\s+depName=(?<depName>[^\\s]+)"
       ]
+    },
+    {
+      "customType": "regex",
+      "description": "Keep GitHub Actions referenced in README examples up to date",
+      "managerFilePatterns": ["/^README\\.md$/"],
+      "matchStrings": [
+        "uses:\\s*(?<depName>actions/[\\w-]+)@(?<currentValue>v[\\d.]+)"
+      ],
+      "datasourceTemplate": "github-tags"
+    },
+    {
+      "customType": "regex",
+      "description": "Keep the nginx-lint version example in README up to date",
+      "managerFilePatterns": ["/^README\\.md$/"],
+      "matchStrings": [
+        "version:\\s*\"(?<currentValue>\\d+\\.\\d+\\.\\d+)\""
+      ],
+      "depNameTemplate": "ghcr.io/walf443/nginx-lint",
+      "datasourceTemplate": "docker"
     }
   ]
 }
