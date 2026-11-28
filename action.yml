@@ -17,7 +17,7 @@ inputs:
   version:
     description: "Version of nginx-lint to use (Docker image tag)"
     required: false
-    default: "0.24.0@sha256:d1e855eb54d8e8c44d6e613fb1eaa5a9591d9f86db0031071a16f191aad7a062" # renovate: datasource=docker depName=ghcr.io/walf443/nginx-lint
+    default: "0.25.0@sha256:2d281f95aaa609b3f4f494fa509b438503c17c631dadf2f68b73eb0aacff8ace" # renovate: datasource=docker depName=ghcr.io/walf443/nginx-lint
   format:
     description: "Output format (github-actions or errorformat or json)"
     required: false
